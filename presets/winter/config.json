@@ -167,11 +167,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "clock_type_width",
                 "x": 1390,
-                "y": 670,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 670
             },
             {
                 "id": "widget_calendar_week_strip_1796311287501",
@@ -188,11 +188,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "calendar_week_strip",
                 "x": 1390,
-                "y": 920,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 920
             },
             {
                 "id": "widget_resource_columns_1796311313865",
@@ -209,11 +209,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "resource_columns",
                 "x": 1642,
-                "y": 420,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 420
             },
             {
                 "id": "widget_timer_pomodoro_1796311378060",
@@ -230,11 +230,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "timer_pomodoro",
                 "x": 1390,
-                "y": 420,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 420
             }
         ],
         "animateWallpaperChanges": true,
@@ -2141,7 +2141,7 @@
             "right": [
                 {
                     "centered": false,
-                    "id": "keyboard_layout",
+                    "id": "shell_update_indicator",
                     "visible": false
                 },
                 {
@@ -2151,17 +2151,22 @@
                 },
                 {
                     "centered": false,
-                    "id": "dashboard_panel_button",
-                    "visible": false
-                },
-                {
-                    "centered": false,
                     "id": "battery",
                     "visible": false
                 },
                 {
                     "centered": false,
+                    "id": "keyboard_layout",
+                    "visible": true
+                },
+                {
+                    "centered": false,
                     "id": "system_monitor",
+                    "visible": true
+                },
+                {
+                    "centered": false,
+                    "id": "dashboard_panel_button",
                     "visible": true
                 },
                 {
@@ -2437,28 +2442,7 @@
             "dynamicWorkspaces": false,
             "maxWindowCount": 2,
             "monochromeIcons": false,
-            "numberMap": [
-                "I",
-                "II",
-                "III",
-                "IV",
-                "V",
-                "VI",
-                "VII",
-                "VIII",
-                "IX",
-                "X",
-                "XI",
-                "XII",
-                "XIII",
-                "XIV",
-                "XV",
-                "XVI",
-                "XVII",
-                "XVIII",
-                "XIX",
-                "XX"
-            ],
+            "numberMap": [],
             "showAppIcons": false,
             "showNumberDelay": 300,
             "shown": 5,
@@ -4162,7 +4146,7 @@
             "style": "android",
             "useThreeWaySliders": true
         },
-        "sidebarStyle": "default",
+        "sidebarStyle": "connect",
         "tabletShade": {
             "edgeDragHeight": 8,
             "liveBackdrop": false
