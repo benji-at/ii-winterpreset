@@ -4,7 +4,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 
 ## Available Presets
 
-- **Winter** (`winter`, v1.0.0) — A cold, foresty desktop background
+- **Winter** (`winter`, v1.0.1) — A cold, foresty desktop background
 
 ## How to Install
 

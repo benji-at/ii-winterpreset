@@ -6,10 +6,10 @@
             "id": "winter",
             "name": "Winter",
             "description": "A cold, foresty desktop background",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "configVersion": 35,
             "path": "presets/winter",
-            "updatedAt": "2026-12-03T15:25:55Z",
+            "updatedAt": "2026-12-03T15:26:27Z",
             "wallpaper": "presets/winter/wallpaper.jpg",
             "banner": "presets/winter/banner.jpg",
             "screenshots": [
