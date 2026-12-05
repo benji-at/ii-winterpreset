@@ -2293,7 +2293,7 @@
             "width": 44
         },
         "sports": {
-            "activeGameId": "401878749",
+            "activeGameId": "401879210",
             "apiEnabled": true,
             "cardAnimation": true,
             "colorMode": "primary",
@@ -3157,7 +3157,7 @@
         "draw": {
             "enable": true
         },
-        "enable": false,
+        "enable": true,
         "files": {
             "enable": true
         },
@@ -3513,7 +3513,8 @@
         "dynamicAlbumColors": true,
         "filterDuplicatePlayers": true,
         "preferMusicPlayers": true,
-        "priorityPlayer": ""
+        "priorityPlayer": "",
+        "showUntaggedMedia": true
     },
     "mediaDownloader": {
         "addChapters": true,
@@ -3548,6 +3549,7 @@
         "autosaveDelay": 400,
         "defaultPaper": "plain",
         "enable": true,
+        "openFloating": true,
         "paperStrength": 50
     },
     "notifications": {
@@ -4157,7 +4159,7 @@
             "style": "android",
             "useThreeWaySliders": true
         },
-        "sidebarStyle": "connect",
+        "sidebarStyle": "default",
         "tabletShade": {
             "edgeDragHeight": 8,
             "liveBackdrop": false
@@ -4403,7 +4405,7 @@
         "aiSummary": true,
         "aiSummaryMinCommits": 10,
         "autoCheckInterval": "daily",
-        "replaceHyprConfig": true
+        "replaceHyprConfig": false
     },
     "updates": {
         "adviseUpdateThreshold": 75,

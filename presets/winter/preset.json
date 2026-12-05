@@ -3,13 +3,18 @@
     "name": "Winter",
     "author": "benji-at",
     "description": "A cold, foresty desktop background",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-e3c2471c.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.4",
+            "date": "2026-12-05",
+            "notes": "patch"
+        },
         {
             "version": "1.0.3",
             "date": "2026-12-03",
