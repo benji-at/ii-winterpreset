@@ -66,6 +66,16 @@
             "shapeMask": "Circle"
         },
         "ignoreAlpha": 0.35000000000000003,
+        "liquidGlass": {
+            "applyToShellApps": true,
+            "depth": 0.9,
+            "dispersion": 0.15,
+            "enable": true,
+            "frost": 0.25,
+            "refraction": 3.2,
+            "splay": 0.35,
+            "windowClasses": []
+        },
         "openrgb": {
             "applyOnStartup": true,
             "devices": [],
@@ -351,6 +361,8 @@
             "height": 1080,
             "width": 1920
         },
+        "sandTransitionDuration": 3600,
+        "sandTransitionQuality": "auto",
         "scaleLargeWallpapers": true,
         "upscaylModel": "upscayl-standard-4x",
         "upscaylPrompt": true,
@@ -1156,6 +1168,14 @@
                 "morphArt": true,
                 "placementStrategy": "free",
                 "wavyRing": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_lyrics": {
+                "colorVariant": "onSurface",
+                "enable": false,
+                "placementStrategy": "free",
                 "widgetSize": 100,
                 "x": 200,
                 "y": 200
@@ -2293,7 +2313,7 @@
             "width": 44
         },
         "sports": {
-            "activeGameId": "401879210",
+            "activeGameId": "401915290",
             "apiEnabled": true,
             "cardAnimation": true,
             "colorMode": "primary",
@@ -3572,7 +3592,7 @@
     "osd": {
         "brightnessKeysOnly": false,
         "enable": true,
-        "height": 500,
+        "height": 400,
         "hideWhenFullscreen": true,
         "indicators": {
             "brightness": true,
@@ -3592,7 +3612,7 @@
             "shapedValues": true
         },
         "position": "right",
-        "showValues": true,
+        "showValues": false,
         "style": "default",
         "timeout": 3000,
         "tuner": {
